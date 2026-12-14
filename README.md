@@ -4,6 +4,26 @@
   Ground Truth: Shashwat_Research_Resume_2026-10-28.pdf
 -->
 
+# Shashwat Upadhyay · Shashwatology
+
+I build AI systems, research prototypes and user-facing software at the intersection of machine learning, trustworthy computing and product engineering.
+
+[Personal portfolio](https://shashwatupadhyay.me) · [GitHub repositories](https://github.com/Shashwatology?tab=repositories) · [Google Scholar](https://scholar.google.com/citations?user=ulC0-soAAAAJ) · [LinkedIn](https://www.linkedin.com/in/shashwatupadhyay/)
+
+## Start here
+
+| Project | What it does |
+| --- | --- |
+| [Tayo](https://github.com/Shashwatology/Tayo) · [Live demo](https://tayo-topaz.vercel.app) | Open-source career intelligence, résumé evidence, job discovery and interview preparation. |
+| [PhysioFM](https://github.com/Shashwatology/PhysioFM) | Research code for video-based physiological signal estimation. |
+| [Aarogya Edge](https://github.com/Shashwatology/aroygagpt) | Offline multilingual Android health education and document reading. |
+| [SentinelAI](https://github.com/Shashwatology/SentinelAI) | SSH authentication-log analysis and defensive threat intelligence. |
+| [Semantic Ctrl-F](https://github.com/Shashwatology/Semantic-Ctrl-F) | Localized image search using CLIP embeddings. |
+| [BUILD-365](https://github.com/Shashwatology/BUILD-365) | Product-building and engineering experiments. |
+
+For research collaboration, open-source contributions or product feedback, use the project-specific issues or the professional links above. Research prototypes, production pilots, coursework and upstream forks should be evaluated separately; a repository is not by itself evidence of peer-reviewed publication or production readiness.
+
+
 <div align="center">
 
 <!-- 00 · COMPACT HERO CARD + ICON QUICK-LINK BAR -->
@@ -22,7 +42,7 @@
   <img src="./cards/title-projects-light.svg" width="100%" alt="02 Featured Research Projects" />
 </picture>
 <a href="https://github.com/Shashwatology/PhysioFM"><img src="./cards/project-physiofm.svg" width="33%" alt="PhysioFM: Foundation Models in rPPG" /></a><a href="https://github.com/Shashwatology/Guardian-Travel-Twin-"><img src="./cards/project-digital-twins.svg" width="33%" alt="Digital Twins in Urban Mobility" /></a><a href="https://github.com/Shashwatology/semantic-drift-vlm-attacks"><img src="./cards/project-vlm-security.svg" width="33%" alt="Semantic Drift in VLMs" /></a>
-<p align="right"><sub><a href="https://github.com/Shashwatology?tab=repositories">Explore all 46 public repositories &#8599;</a></sub></p>
+<p align="right"><sub><a href="https://github.com/Shashwatology?tab=repositories">Explore public repositories &#8599;</a></sub></p>
 
 <!-- 03 · PUBLICATIONS & SCHOLARLY MILESTONES -->
 <picture>
